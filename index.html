@@ -14,7 +14,7 @@
       margin: 0;
       min-height: 100vh;
       font-family: Tahoma, sans-serif;
-      background: linear-gradient(135deg, #ffe4ef, #fff5f9);
+      background: linear-gradient(135deg, #ffe4ef, #fff7fb);
       display: flex;
       justify-content: center;
       align-items: center;
@@ -25,36 +25,50 @@
     .card {
       position: relative;
       width: 100%;
-      max-width: 650px;
-      background: rgba(255, 255, 255, 0.9);
+      max-width: 680px;
+      background: rgba(255,255,255,0.94);
       border: 3px solid #f3b6cc;
-      border-radius: 30px;
-      padding: 40px 28px;
+      border-radius: 32px;
+      padding: 35px 25px;
       text-align: center;
-      box-shadow: 0 15px 40px rgba(180, 100, 130, 0.2);
+      box-shadow: 0 15px 40px rgba(180,100,130,0.22);
+      overflow: hidden;
     }
 
     .decoration {
-      font-size: 28px;
-      letter-spacing: 8px;
-      margin-bottom: 15px;
-    }
-
-    h1 {
-      color: #d66d98;
-      font-size: 32px;
-      margin-bottom: 25px;
+      font-size: 26px;
+      letter-spacing: 7px;
+      margin-bottom: 12px;
     }
 
     .heart {
       font-size: 55px;
+      margin: 5px;
       animation: heartbeat 1.5s infinite;
+    }
+
+    h1 {
+      color: #d66d98;
+      font-size: 30px;
+      margin: 15px 0 25px;
+    }
+
+    .photo {
+      width: 90%;
+      max-width: 480px;
+      max-height: 500px;
+      object-fit: cover;
+      border-radius: 22px;
+      border: 4px solid #f3b6cc;
+      margin: 12px auto 22px;
+      display: block;
+      box-shadow: 0 8px 25px rgba(180,100,130,0.2);
     }
 
     p {
       font-size: 17px;
       line-height: 2.2;
-      margin: 14px 0;
+      margin: 15px 5px;
     }
 
     .special {
@@ -64,10 +78,10 @@
     }
 
     .ending {
-      margin-top: 28px;
-      font-size: 19px;
+      margin-top: 25px;
       color: #c95787;
       font-weight: bold;
+      font-size: 19px;
     }
 
     .corner {
@@ -96,7 +110,7 @@
     }
 
     @keyframes heartbeat {
-      0%, 100% {
+      0%,100% {
         transform: scale(1);
       }
       50% {
@@ -106,15 +120,19 @@
 
     @media (max-width: 500px) {
       .card {
-        padding: 35px 20px;
+        padding: 32px 18px;
       }
 
       h1 {
-        font-size: 27px;
+        font-size: 26px;
       }
 
       p {
         font-size: 15px;
+      }
+
+      .photo {
+        width: 95%;
       }
     }
   </style>
@@ -135,13 +153,18 @@
 
     <h1>برای مبی، دخملیِ من 🥹🎀</h1>
 
+    <img
+      class="photo"
+      src="IMG_20260827_205047_541.jpg"
+      alt="عکس اول">
+
     <p>
-      مبی...
+      مبی... 🥺
       <br>
       می‌دونم این چند روز با بعضی رفتارام ناراحتت کردم
       و شاید باعث شدم حس خوبی نداشته باشی.
       <br>
-      واقعاً بابتش معذرت می‌خوام. 🥺
+      واقعاً بابتش معذرت می‌خوام.
     </p>
 
     <p>
@@ -169,14 +192,19 @@
       و رفتارم باشه و دوباره ناراحتت نکنم.
     </p>
 
+    <img
+      class="photo"
+      src="IMG_20260827_205103_884.jpg"
+      alt="عکس دوم">
+
     <div class="ending">
       مبی، واقعاً متأسفم. 🤍
       <br>
       ببخش منو دخملی. 🎀
     </div>
 
-    <div class="decoration" style="margin-top: 25px;">
-      🌸 💗 🌸 💗 🌸
+    <div class="decoration" style="margin-top:25px;">
+      🌸 💗 ✨ 💗 🌸
     </div>
 
   </div>
